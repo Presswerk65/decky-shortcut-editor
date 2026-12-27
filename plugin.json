@@ -1,0 +1,11 @@
+{
+  "name": "Shortcut Editor",
+  "author": "Presswerk65",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["library", "shortcuts", "non-steam"],
+    "description": "Edit the target and start directory of non-Steam shortcuts in Game Mode.",
+    "image": ""
+  }
+}
