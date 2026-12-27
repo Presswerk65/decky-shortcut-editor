@@ -17,7 +17,8 @@ Plugin für [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader), m
 
 ## Installation
 
-1. ZIP-Datei bauen (siehe unten) und auf das Gerät kopieren.
+1. [decky-shortcut-editor-0.1.0.zip](https://github.com/Presswerk65/decky-shortcut-editor/raw/main/release/decky-shortcut-editor-0.1.0.zip)
+   herunterladen und auf das Gerät kopieren.
 2. In den Decky-Einstellungen den Entwicklermodus aktivieren.
 3. Im Reiter „Entwickler“ das Plugin aus der ZIP-Datei installieren.
 
